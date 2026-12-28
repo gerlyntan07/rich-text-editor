@@ -1,6 +1,6 @@
 {
   "name": "@vangoat_/rich-text-editor",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Customizable, themeable React rich-text editor built on Tiptap v3 with A2 Ribbon Tabs, configurable flat toolbars, callback-driven uploads, DOMPurify sanitization, and email-safe HTML export.",
   "license": "MIT",
   "homepage": "https://github.com/gerlyntan07/rich-text-editor#readme",
